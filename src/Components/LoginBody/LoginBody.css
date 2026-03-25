@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+#login-body {
+    width: 100vw;
+    background-color: #c9caf7;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#form {
+    background-color: white;
+    width: 30vw;
+    height: 70vh;
+}
+#titles h1{
+    margin-left: 2vw;
+    margin-top: 2vh;
+}
+#titles p{
+    margin-left: 2vw;
+    margin-top: 2vh;
+    font-size: 13px;
+    font-weight: 300;
+}
+#titles a {
+    color: black;
+}
+
+#form-input {
+    display: flex;
+    flex-direction: column;
+    margin-top: 5vh;
+}
+
+#form-input label {
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 1vh;
+    margin-left: 2vw;
+}
+
+#form-input input {
+    height: 7vh;
+    width: 87%;
+    background-color: #d8d7d7;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    margin-left: 2vw;
+    margin-bottom: 3vh;
+}
+
+#form-input input::placeholder{
+    padding: 10px;
+}
+
+#form-input a {
+    font-size: 12px;
+    color: black;
+    margin-left: 2vw;
+
+}
+#access-account button{
+    width: 87%;
+    background-color: #c92071;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    height: 7vh;
+    border: none;
+    margin-left: 2vw;
+    margin-top: 2vh;
+}
+#login-with p {
+    font-size: 12px;
+}
+#login-with {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4vh;
+    gap: 20px;
+}

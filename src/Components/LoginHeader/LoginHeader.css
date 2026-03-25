@@ -1,0 +1,6 @@
+#login-header {
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    margin-left: 3vw;
+}
